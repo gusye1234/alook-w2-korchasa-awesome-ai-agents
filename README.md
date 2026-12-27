@@ -183,6 +183,7 @@ Table of Contents:
 #### LLM-Powered Platforms
 
 - [agno-agi/agno](https://github.com/agno-agi/agno) (43566 Python) - Agno is a lightweight, model-agnostic library for building advanced AI agents with memory, knowledge, tools, and reasoning capabilities, supporting multi-modal inputs and outputs and featuring an advanced multi-agent architecture.
+- [alookai/alook](https://github.com/alookai/alook) (1700 TypeScript) - Open-source (Apache-2.0) local-first multiplayer team and community chat workspace where human teammates and local coding agents (Claude Code, Codex, OpenCode, Cursor) collaborate in shared channels with mobile/web access and zero token markup ([alook.ai](https://alook.ai)).
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) (59712 Go) - AI-powered CLI tool for code review, evolved from Alibaba Group's internal assistant, using a hybrid architecture of deterministic pipelines and LLM agents for precise, line-level comments.
 - [arc53/DocsGPT](https://github.com/arc53/DocsGPT) (18426 TypeScript) - DocsGPT is an open-source private AI platform for building intelligent agents, assistants, and enterprise search with multi-format document analysis, web data integration, multi-model support, and secure, scalable deployment.
 - [camel-ai/camel](https://github.com/camel-ai/camel) (18147 Python) - CAMEL is an open-source multi-agent framework designed for large-scale simulations to study the scaling laws and emergent behaviors of agents in complex environments.
